@@ -2,6 +2,7 @@
 // The formality of testifying against the smallness of a goldfish
 // does the heavy lifting, and the bowl at the end is the verdict.
 // Nothing here needs explaining, which is exactly why it sounds true.
+// A straight face turns an absurd errand into sworn testimony.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
